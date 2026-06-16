@@ -1,0 +1,39 @@
+{
+  "name": "achadinhos-mercadolivre",
+  "version": "1.0.0",
+  "description": "Extensão de navegador que encontra promoções automaticamente no Mercado Livre",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LeviMaycon/achadinhos-mercadolivre.git"
+  },
+  "keywords": [
+    "chrome-extension",
+    "mercadolivre",
+    "deals",
+    "manifest-v3",
+    "typescript"
+  ],
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && node scripts/build-entries.mjs && node scripts/post-build.mjs",
+    "dev": "vite build --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src --ext .ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.287",
+    "@types/node": "^22.10.2",
+    "@types/webextension-polyfill": "^0.12.1",
+    "jsdom": "^25.0.1",
+    "typescript-eslint": "^8.18.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3",
+    "vitest": "^2.1.8"
+  },
+  "dependencies": {
+    "webextension-polyfill": "^0.12.0"
+  }
+}

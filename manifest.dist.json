@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "Achadinhos MercadoLivre",
+  "version": "1.0.0",
+  "description": "Encontra promocoes automaticamente nas categorias do Mercado Livre",
+
+  "permissions": ["tabs", "scripting", "storage", "alarms", "offscreen"],
+
+  "host_permissions": ["https://*.mercadolivre.com.br/*"],
+
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["https://*.mercadolivre.com.br/*"],
+      "js": ["content-scripts/main.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "assets/logo.png",
+      "32": "assets/logo.png",
+      "48": "assets/logo.png",
+      "128": "assets/logo.png"
+    }
+  },
+
+  "icons": {
+    "16": "assets/logo.png",
+    "32": "assets/logo.png",
+    "48": "assets/logo.png",
+    "128": "assets/logo.png"
+  },
+
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; base-uri 'none';"
+  }
+}

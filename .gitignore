@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.*
+
+# Test cache
+coverage/
+
+# Local documentation (not published)
+cursor.md
+FUNCIONAMENTO.md
+
+# Legacy files at repository root (superseded by src/ and dist/)
+/background.js
+/content.js
+/popup.js
+/popup.html
+/manifest.json
